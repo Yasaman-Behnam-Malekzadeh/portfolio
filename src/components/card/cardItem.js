@@ -66,6 +66,7 @@ function CardItem({
                 >
                   <BoxArrowUpRight />
                 </a>
+                
               </Tippy>
             {  t(linkedin_address) !== "" && (
                 <Tippy content="Linkedin address">
@@ -73,7 +74,7 @@ function CardItem({
                     href={t(linkedin_address)}
                     target="_blank"
                     rel="noreferrer"
-                    className="btn btn-sm"
+                    className="ms-2 btn btn-sm"
                   >
                     <Linkedin />
                   </a>
