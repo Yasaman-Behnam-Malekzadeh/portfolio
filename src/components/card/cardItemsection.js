@@ -1,9 +1,11 @@
+/* eslint-disable react/prop-types */
+/* eslint-disable react/react-in-jsx-scope */
 import CardItem from "./cardItem";
 
 function CardItemEducation({ info, title }) {
   return (
+    // eslint-disable-next-line react/jsx-no-comment-textnodes
     <div className="card-item-section container pb-3">
-      // eslint-disable-next-line react/react-in-jsx-scope
       <div className="card-item-section__title fs-3 mb-5">{title}</div>
       <div className="card-item-section__items">
         {info.map((item) => (
