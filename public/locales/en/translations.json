@@ -35,12 +35,10 @@
     "title": "Certifications"
   },
   "experienceEducation": "History",
-   "featuredProjects": {
-    
-  },
+  "featuredProjects": {},
   "experiences": {
     "title": "Work Experiences",
-      "knitflora": {
+    "knitflora": {
       "name": "Knitflora.com",
       "position": "Creator & Frontend & QA",
       "startDate": "October 2026",
